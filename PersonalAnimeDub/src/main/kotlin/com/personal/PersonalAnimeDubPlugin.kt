@@ -10,5 +10,12 @@ class PersonalAnimeDubPlugin : Plugin() {
         registerMainAPI(WCOStreamProvider())
         registerMainAPI(AnimeGGProvider())
         registerMainAPI(AnimeHub123Provider())
+        registerMainAPI(AnisugeProvider())
+        registerMainAPI(MiruroProvider())
+        registerMainAPI(AnitakuProvider())
+        registerMainAPI(KaaProvider())
+        registerMainAPI(AnimexProvider())
+        registerMainAPI(UniqueStreamProvider())
+        registerMainAPI(JustAnimeProvider())
     }
 }
