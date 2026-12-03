@@ -11,7 +11,7 @@ class Site123animehubProvider : MainAPI() {
     override var lang = "en"
     override val supportedTypes = setOf(TvType.Anime, TvType.AnimeMovie, TvType.OVA)
 
-    override val mainPage = mainPageOf(mainUrl to "Home")
+    override val mainPage = mainPageOf("$mainUrl/dubbed-anime" to "Dubbed Anime")
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
         val doc = app.get(request.data).document
