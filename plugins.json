@@ -2154,5 +2154,26 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=xanime.me&sz=%size%",
         "apiVersion": 1,
         "fileHash": "sha256-48facdbf628acb6832dbdb43ba93490cfcb0b742d870f462d81ae499b1680a3e"
+    },
+    {
+        "fileHash": "sha256-c1278dceb540f9375f6849e982832d4d0174f31b8b9cafde0f7de5dd5ab45425",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 12646,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "AnimeGGProvider",
+        "description": "animegg.org (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AnimeGGProvider.cs3",
+        "name": "AnimeGGProvider"
     }
 ]
