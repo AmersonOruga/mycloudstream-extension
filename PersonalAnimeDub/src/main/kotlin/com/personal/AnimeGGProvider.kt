@@ -51,7 +51,7 @@ class AnimeGGProvider : MainAPI() {
         val dubEpisodes = doc.select("ul.newmanga li a").mapNotNull { ep ->
             val text = ep.text().trim()
             val href = fixUrlNull(ep.attr("href")) ?: return@mapNotNull null
-            if (!FilterUtils.isEnglishDub(text) && !href.contains("dub", ignoreCase = true)) {
+            if (!href.contains("#dubbed", ignoreCase = true) && !FilterUtils.isEnglishDub(text)) {
                 return@mapNotNull null
             }
             newEpisode(href) { this.name = text }
@@ -71,8 +71,9 @@ class AnimeGGProvider : MainAPI() {
         callback: (ExtractorLink) -> Unit
     ): Boolean {
         val doc = app.get(data).document
+        val dubContainer = doc.selectFirst("#dubbed") ?: return false
         val sourceRegex = Regex("""file\s*:\s*["']([^"']*video\.mp4[^"']*)["'][^}]*label\s*:\s*["']([^"']+)["']""")
-        doc.select("iframe").forEach { iframe ->
+        dubContainer.select("iframe").forEach { iframe ->
             val src = fixUrlNull(iframe.attr("src")) ?: return@forEach
             if (src.contains("/embed/")) {
                 val embedHtml = app.get(src, referer = data).text
