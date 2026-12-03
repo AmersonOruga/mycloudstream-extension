@@ -635,5 +635,1524 @@
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/yts.png",
         "apiVersion": 1,
         "fileHash": "sha256-d26333c742f8ea8ae62919fc085cf0f6be99881c985595d9df507a9eda06ded6"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
+        "fileHash": "sha256-e5265e4f73a66e1654513f2880634b692465548b6d1293b6fbc7abd93ed1a13f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50117,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "4KHDHub",
+        "description": "The 4KHDHub source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/4KHDHub.cs3",
+        "name": "4KHDHub"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/AniKage.png",
+        "fileHash": "sha256-9a09ff77ce5011b7c0dde8b51ee083db95218ec97870fd458cf53b66425b0c22",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50112,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "AniKage",
+        "description": "The AniKage source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniKage.cs3",
+        "name": "AniKage"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/AniZone.png",
+        "fileHash": "sha256-20cf0d1dea7fba76ad9098451aba26ed60b839f76b54af39472bc55859688777",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50112,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "AniZone",
+        "description": "The AniZone source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniZone.cs3",
+        "name": "AniZone"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Castle.png",
+        "fileHash": "sha256-0a07d11a4ba4dad94195abb3249d1d92635cc9339d310daf1af6c2b69ae268fc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50103,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Castle",
+        "description": "The Castle source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Castle.cs3",
+        "name": "Castle"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-92cd0daabb7a0ecf042cea32587438a4c8bd154b05a2b0b4d6a796a3c94c9794",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50109,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "CineCalidad",
+        "description": "The CineCalidad source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/CineCalidad.cs3",
+        "name": "CineCalidad"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Cinejoy.png",
+        "fileHash": "sha256-a0c45cfd03e7299e2b01f5dc70a0281603ddb4356c6b5f9aa2b750edb25a6ce6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50116,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Cinejoy",
+        "description": "The Cinejoy source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Cinejoy.cs3",
+        "name": "Cinejoy"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Cinezo.png",
+        "fileHash": "sha256-01e3b36e39fddfe853a9ee5cb6b1df4b8cd48aeec40dfa7ef42bc43c037d2168",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50105,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Cinezo",
+        "description": "The Cinezo source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Cinezo.cs3",
+        "name": "Cinezo"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-aabbf2c503c32e721354491750f650c7245cfd86bc3ed39dd5c3b23653261a61",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50098,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Dexter",
+        "description": "The Dexter source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Dexter.cs3",
+        "name": "Dexter"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Dulo.png",
+        "fileHash": "sha256-48ffcadda08a44fb91a2172a5a161b74c1ab77ac0308525f7712268e32bbbd0a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50091,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Dulo",
+        "description": "The Dulo source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Dulo.cs3",
+        "name": "Dulo"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-3047dd56a8fde832b77b3ba64b06f3a422fad546ac1d49e58aef983e153d0319",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50112,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Einthusan",
+        "description": "The Einthusan source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Einthusan.cs3",
+        "name": "Einthusan"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/HackStore.png",
+        "fileHash": "sha256-2c576f6c8096427d5cc60c47468352e4567f005708a3094ba3f5dcf829ed6d63",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50112,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "HackStore",
+        "description": "The HackStore source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/HackStore.cs3",
+        "name": "HackStore"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/HDHub4u.png",
+        "fileHash": "sha256-34c1b639ce3b007201fe18c74e4335285898573f6f788023df661a3a57761000",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50120,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "HDHub4u",
+        "description": "The HDHub4u source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/HDHub4u.cs3",
+        "name": "HDHub4u"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/HDMovie4.png",
+        "fileHash": "sha256-8e2fca4ea7816cc0059191530e3249230031ad5fc493ef47a59128243ae0f6ef",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50110,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "HDMovie4",
+        "description": "The HDMovie4 source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/HDMovie4.cs3",
+        "name": "HDMovie4"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/KissKH.png",
+        "fileHash": "sha256-05bc67e2a909274b436593039d9911cf5187e69d776142ace295c3c28026366d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50112,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "KissKH",
+        "description": "The KissKH source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/KissKH.cs3",
+        "name": "KissKH"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/KmMovies.png",
+        "fileHash": "sha256-0642825785d1bd0ce651c42c3743affce4acd2f048713ccfdff2a371fb23d060",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50103,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "KmMovies",
+        "description": "The KmMovies source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/KmMovies.cs3",
+        "name": "KmMovies"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-6f42a26738e9dfa1fcea6d181999b3c69614ebac430dc094c584186587255e08",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50119,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "LaMovie",
+        "description": "The LaMovie source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/LaMovie.cs3",
+        "name": "LaMovie"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/MalluMV.png",
+        "fileHash": "sha256-9f95d9465a5b8562fd9d303bb725565f3b1689656332141f5876073e0be2fb86",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50120,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "MalluMV",
+        "description": "The MalluMV source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MalluMV.cs3",
+        "name": "MalluMV"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Mapple.png",
+        "fileHash": "sha256-3d1417bc0bbd47a934030b30b83697934a514697f9287e199216d8eeb44d711d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50099,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Mapple",
+        "description": "The Mapple source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Mapple.cs3",
+        "name": "Mapple"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/MaxVOD.png",
+        "fileHash": "sha256-19c16c8222ba98cf0117bd7335493c3ca87026f3020da4000e80bd724839078e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50114,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "MaxVOD",
+        "description": "The MaxVOD source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MaxVOD.cs3",
+        "name": "MaxVOD"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/MovieBox.png",
+        "fileHash": "sha256-aec179afa83d5d483a4c384f376ac6bb08bd3c8dfeffd7c5432e9e095c9a0859",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50101,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "MovieBox",
+        "description": "The MovieBox source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MovieBox.cs3",
+        "name": "MovieBox"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/MovieLinkBD.png",
+        "fileHash": "sha256-02a5d40d8ce507fb42c9413032dc35e868bff7a589a83fa49d5d16731c891329",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50116,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "MovieLinkBD",
+        "description": "The MovieLinkBD source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MovieLinkBD.cs3",
+        "name": "MovieLinkBD"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-278d50b0eee05ee19f244d3845555afd7e0b19ad806ea935957cde953ea2abeb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50102,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Movies4u",
+        "description": "The Movies4u source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Movies4u.cs3",
+        "name": "Movies4u"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/MoviesBazar.png",
+        "fileHash": "sha256-6e029ccb0f3ad9826e462953e361fdba2622cbb98d68e4d824fd623a0fd3c4a5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50114,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "MoviesBazar",
+        "description": "The MoviesBazar source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MoviesBazar.cs3",
+        "name": "MoviesBazar"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-c37b42326fb1b172ee201a77e5f42d1682f76baba2594583ece7e7b2f91bcc79",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50115,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MoviesDrive",
+        "description": "The MoviesDrive source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MoviesDrive.cs3",
+        "name": "MoviesDrive"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-c9b7b369b89bd766dc70d6b6ee3bf1343e1e8f6441c89ae1c153afceb9b9fc8b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50115,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MoviesHunt",
+        "description": "The MoviesHunt source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MoviesHunt.cs3",
+        "name": "MoviesHunt"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-dc33ce61ebadecaf55272e5d2a1fd4b756ba81add66f7a6fe2c7e7d31b91a064",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50105,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MoviesMod",
+        "description": "The MoviesMod source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MoviesMod.cs3",
+        "name": "MoviesMod"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Movy.png",
+        "fileHash": "sha256-d904e2f6f7503fb1a7d215ce23ba80cc4502307ad560993e3ee82f8ac6922509",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50096,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Movy",
+        "description": "The Movy source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Movy.cs3",
+        "name": "Movy"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-fde27b5c63810a2274a7642021b7f9cb0bd7b5b957333dee7df67c08437c13c2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50110,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MultiMovies",
+        "description": "The MultiMovies source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MultiMovies.cs3",
+        "name": "MultiMovies"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/NetMirror.png",
+        "fileHash": "sha256-f14381206a2fc5c0ebf79baf76c4ec4b2b8733123ded6fd71360146ac00ee365",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50104,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "NetMirror",
+        "description": "The NetMirror source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/NetMirror.cs3",
+        "name": "NetMirror"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Nxsha.png",
+        "fileHash": "sha256-d3fe13860bb0d89392291f50d646c1fb645fda12f5c8d3ddc963979876186c95",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50109,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Nxsha",
+        "description": "The Nxsha source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Nxsha.cs3",
+        "name": "Nxsha"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Obejrzyj.png",
+        "fileHash": "sha256-8d0182aba9ee6a234d3657cecca7e355a4ae610ef5c664a50ff4ce1ee7b20d22",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50114,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Obejrzyj",
+        "description": "The Obejrzyj source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Obejrzyj.cs3",
+        "name": "Obejrzyj"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-dac86f8c0b2c6512cf792a1785bb280c92d18885366d292b7ae177ce5a4980d3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50111,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "OndaSpanish",
+        "description": "The OndaSpanish source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/OndaSpanish.cs3",
+        "name": "OndaSpanish"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/PremiumSmart.png",
+        "fileHash": "sha256-6677d43f14deda509f0d42a1712d0ef2c31309afb19a97e701e9aa95e8113935",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50110,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "PremiumSmart",
+        "description": "The PremiumSmart source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/PremiumSmart.cs3",
+        "name": "PremiumSmart"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/SoraStream.png",
+        "fileHash": "sha256-6c19155ea41e2bd47925cf2ace3e4458e6a1022c8a6893a2835f82da39bdb0f6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50118,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "SoraStream",
+        "description": "The SoraStream source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/SoraStream.cs3",
+        "name": "SoraStream"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/SpaceDom.png",
+        "fileHash": "sha256-38766f894b59b5a9b1cbdbb4d45b0d6ce29d2819edfda0740ac12b05750a20fc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50105,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "SpaceDom",
+        "description": "The SpaceDom source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/SpaceDom.cs3",
+        "name": "SpaceDom"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-62168d8513d5942bd6fab047784a3d9c96247fcbb42dbee7a6984038f6dbe333",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50119,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "TamilBlasters",
+        "description": "The TamilBlasters source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/TamilBlasters.cs3",
+        "name": "TamilBlasters"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/ToonWorld4All.png",
+        "fileHash": "sha256-c25f0184572741ceb69aa56add96e4f4c03d899f49d1c628a7c04d2b2acfb75a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50116,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "ToonWorld4All",
+        "description": "The ToonWorld4All source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/ToonWorld4All.cs3",
+        "name": "ToonWorld4All"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/UHDMovies.png",
+        "fileHash": "sha256-c985a4ca0423d79a2d61182a9ef233c413497e8ca38618ebe904a6b16549e6fd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50110,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "UHDMovies",
+        "description": "The UHDMovies source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/UHDMovies.cs3",
+        "name": "UHDMovies"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
+        "fileHash": "sha256-4339cf1b30bc931246a5db19bd76ce78b8713a52d390753b7476efe85011d23d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50100,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "VAplayer",
+        "description": "The VAplayer source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VAplayer.cs3",
+        "name": "VAplayer"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/VegaMovies.png",
+        "fileHash": "sha256-49f9420aec5a26d5b964ac58c2dbdf67a68bb2f3e3e3b20b8957cb5f3d1d8184",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50128,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "VegaMovies",
+        "description": "The VegaMovies source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VegaMovies.cs3",
+        "name": "VegaMovies"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/VidBolt.png",
+        "fileHash": "sha256-1960166c41edcebc74e669faeb8d0ef46ccc0cbc5d008e6033171b01e5b5644c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50105,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "VidBolt",
+        "description": "The VidBolt source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VidBolt.cs3",
+        "name": "VidBolt"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/VidFast.png",
+        "fileHash": "sha256-099beb47526b23654d1dba09092eee06b71a2f27f3ee4e94f502d0c8d12924c0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50105,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "VidFast",
+        "description": "The VidFast source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VidFast.cs3",
+        "name": "VidFast"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Vidlink.png",
+        "fileHash": "sha256-1e3aada41bc4206a1c1dd4a6aaa335cf4e5531aa5ea6aa7c4b180d2fb060c54a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50108,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Vidlink",
+        "description": "The Vidlink source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Vidlink.cs3",
+        "name": "Vidlink"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/VidNest.png",
+        "fileHash": "sha256-e7f893409fdcc4fdf4d226ace0b2c33c21939283d22a7a346a62adbff6c96bde",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50115,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "VidNest",
+        "description": "The VidNest source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VidNest.cs3",
+        "name": "VidNest"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Vidrock.png",
+        "fileHash": "sha256-65f230a310b7a2f82f7f85a872e657e279f2ac0f1391b0c1c49247e295d8ca54",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50116,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Vidrock",
+        "description": "The Vidrock source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Vidrock.cs3",
+        "name": "Vidrock"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Way2Movies.png",
+        "fileHash": "sha256-b58aa722acfc9c65a782964919e9244c63a0ed42528a05aae40e080212eb8520",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 50124,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kotlinsyd"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Way2Movies",
+        "description": "The Way2Movies source only, powered by the PlavioHD addon.",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Way2Movies.cs3",
+        "name": "Way2Movies"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniChan.cs3",
+        "status": 1,
+        "version": 19,
+        "name": "AniChan",
+        "internalName": "AniChan",
+        "authors": [
+            "raghav"
+        ],
+        "description": "Watch Anime in HD with Sub, Dub and Hardsub",
+        "fileSize": 82509,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/YxgDK6JP2h08FlpZs__vP2otL3HKp3IXfvb9jVUt0HgWy1V9xcWbIdkH8_o9Z6QQYnRVYPatjcPTcOIpeWtI",
+        "apiVersion": 1,
+        "fileHash": "sha256-20ac66c0d1934ab8fe37aa794d42e8272cb970c37ae14b7162c572c9803f59ec"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Anidap.cs3",
+        "status": 1,
+        "version": 22,
+        "name": "Anidap",
+        "internalName": "Anidap",
+        "authors": [
+            "raghav"
+        ],
+        "description": "Anime with Sub, Dub from Anidap",
+        "fileSize": 85659,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://anidap.lol/logo.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-505a7f2d1a4eb9e3078ed4ad88249471d60dd111a14a3392751fea0c55a49b52"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniHosts.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "AniHosts",
+        "internalName": "AniHosts",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Anime with multi audio (hindi,english,sub,kannada,telugu,tamil)",
+        "fileSize": 87645,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://anihosts.xyz/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-cf7629e022aae7b7a19f8ae1ceae9b4139fff9963e56de865a6b341ce98d94ea"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniKotoAnime.cs3",
+        "status": 1,
+        "version": 22,
+        "name": "AniKotoAnime",
+        "internalName": "AniKotoAnime",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "AniKoto Anime - Watch Anime Sub & Dub in HD",
+        "fileSize": 65043,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-bc2ef8826a19cfcf88571adc84a3e00156e1bac6abc33906fbabae4013630c0c"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniLight.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "AniLight",
+        "internalName": "AniLight",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Anime with Sub & Dub",
+        "fileSize": 79638,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://anilight.live/favicon-96x96.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-2fabebf7f5479d90f592183d7c4d2ad4a1aee2c18a9f2aa48e702ab7c6eaa26e"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniPM.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "AniPM",
+        "internalName": "AniPM",
+        "authors": [
+            "raghav"
+        ],
+        "description": "Anime with Sub & Dub and multi audio",
+        "fileSize": 91174,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ani.pm&sz=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-b3e2bb19feb80eb01679d1484f92f3b65e612f72ce2d2a735e2f885f81f561dc"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniSuge.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "AniSuge",
+        "internalName": "AniSuge",
+        "authors": [
+            "raghav"
+        ],
+        "description": "Anime from AniSuge with Sub and Dub",
+        "fileSize": 78873,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://animesuge.at/storage/media/2026/08/logo.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-e9547cd5779c43ff29e88aadc2ea627436230c40c2ee0629352093d4abacb02a"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AniWaves.cs3",
+        "status": 1,
+        "version": 12,
+        "name": "AniWaves",
+        "internalName": "AniWaves",
+        "authors": [
+            "raghav"
+        ],
+        "description": "mostly 720p sub and dub anime",
+        "fileSize": 70628,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/F3jWPSrcSNIACoBThPkbgzWu0ejHPmlCNUTNnfOkDfTTzW027WhzhfmWaT18bYwTT9vM-gGs7bRuU8z6rqqudA",
+        "apiVersion": 1,
+        "fileHash": "sha256-1bf405b4012ce4b556f6b52dfe91c582354e6dd3fa1f3d6269da83d3a3c74e70"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Anv.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "Anv",
+        "internalName": "Anv",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Anime sub and dub",
+        "fileSize": 69254,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://anv.to/brand/icon-512.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-282c43012d0677ae8f88427a71508d311d05bb0b51cb9ec5912a3c3ab9917fda"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/GoTaku.cs3",
+        "status": 1,
+        "version": 14,
+        "name": "GoTaku",
+        "internalName": "GoTaku",
+        "authors": [
+            "raghav"
+        ],
+        "description": "Hardsub and dub from Gotaku",
+        "fileSize": 72452,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://gotaku.to/images/icons/logo-white.png?v21",
+        "apiVersion": 1,
+        "fileHash": "sha256-790da407529867811a456e561ae722b6603d776b6bad20c8ae5e6d744dbb6899"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/JustPlay.cs3",
+        "status": 1,
+        "version": 57,
+        "name": "JustPlay",
+        "internalName": "JustPlay",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
+        "fileSize": 685215,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-8de8d9ec6a72b5315b71b67ef120a5cf26f690195d5c36dbecd797269f82e720"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Kdesa.cs3",
+        "status": 1,
+        "version": 12,
+        "name": "Kdesa",
+        "internalName": "Kdesa",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "KDesa - Movies, TV Shows & Anime Multi-source,Multi-audio in hindi,english etc",
+        "fileSize": 81702,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://kdesa.stream/android-chrome-192x192.png?v=6",
+        "apiVersion": 1,
+        "fileHash": "sha256-cf0ecc9df56dc8aed74b5d168016c4b25f68691f6417a52b1f55423828d901b3"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Multimovies.cs3",
+        "status": 1,
+        "version": 15,
+        "name": "Multimovies",
+        "internalName": "Multimovies",
+        "authors": [
+            "raghav,phisher,csksy"
+        ],
+        "description": "Multimovies - Movies, TV Shows & Anime",
+        "fileSize": 150596,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://m1.multimovies.courses/assets/img/logo.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-1a293e6064938d4258727fd4bfddf24a22741b11e34c228063db6b8c2d89ad05"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Nepu.cs3",
+        "status": 1,
+        "version": 9,
+        "name": "Nepu",
+        "internalName": "Nepu",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Movies, shows, cartoons and anime in HD",
+        "fileSize": 87559,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie",
+            "Cartoon"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/RVADHx9LB0v5T0icvbhDrnVN32jrNMGG6MpDKWnHK6uPIQESx0yIIbQNQBCj_GcX42HqnQ6Bf1sfkTKDMSrnQQ=w240-h480-rw",
+        "apiVersion": 1,
+        "fileHash": "sha256-629651e0f80fa1f6c9a5bcf45ed94c7440db12e15508ca30060e6c0879dcc970"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/NetNaija.cs3",
+        "status": 1,
+        "version": 23,
+        "name": "NetNaija",
+        "internalName": "NetNaija",
+        "authors": [
+            "raghav"
+        ],
+        "description": "NetNaija - Watch Movies, TV Series, Anime, bollywood, Korean & Hollywood. HD streaming with multi-language.",
+        "fileSize": 102028,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-97d38b409dad111f1afc2df805550e31a2292b406a0385a11201a11b6d621c2b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/NetNaija-box.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "NetNaija-box",
+        "internalName": "NetNaija-box",
+        "authors": [
+            "raghav"
+        ],
+        "description": "NetNaija-box - Multi Language Movies, Series and Live Sports. HD streaming with multiple dubs and subtitles.",
+        "fileSize": 157459,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Live"
+        ],
+        "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-b489cdcfbd52a9fa0fcf440d3d44e3d3fdb38ccab9766f95b8118fb4e1b2e822"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/NineAnime.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "NineAnime",
+        "internalName": "NineAnime",
+        "authors": [
+            "raghav"
+        ],
+        "description": "anime from 9anime clone with sub and dub",
+        "fileSize": 56433,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://cachedimages.podchaser.com/256x256/aHR0cHM6Ly9pLmF1ZGlvbWFjay5jb20vOWFuaW1lcy8zODE4MDE3MGZmLndlYnA%2FbWluPXRydWUmaGVpZ2h0PTE0MDAmd2lkdGg9MTQwMA%3D%3D/aHR0cHM6Ly93d3cucG9kY2hhc2VyLmNvbS9pbWFnZXMvbWlzc2luZy1pbWFnZS5wbmc%3D",
+        "apiVersion": 1,
+        "fileHash": "sha256-f47f20dd87d25af0231633ef71e393fb0f007d321efa527991a3309b06fc53c0"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Play4u.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Play4u",
+        "internalName": "Play4u",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Play4u - Movies and series with multi-language audio and quality options",
+        "fileSize": 63653,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-c0215d46d978f75fd1dcfb8c383524ae7ad4b534456b55005ba10ad85f6449d1"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/RaghavAnime.cs3",
+        "status": 1,
+        "version": 98,
+        "name": "RaghavAnime",
+        "internalName": "RaghavAnime",
+        "authors": [
+            "raghav"
+        ],
+        "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources",
+        "fileSize": 724600,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-6df3177750d9d0e6bffb8a039746e214c2c85d029fd3aa064aaf803e7d024e51"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/RaghavAnimeKitsu.cs3",
+        "status": 1,
+        "version": 49,
+        "name": "RaghavAnimeKitsu",
+        "internalName": "RaghavAnimeKitsu",
+        "authors": [
+            "raghav"
+        ],
+        "description": "ONE STOP SOLUTION FOR ANIME(SUB,DUB,hardsub) collection of best sources - Kitsu Catalog",
+        "fileSize": 712247,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-Images.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-dae3d3fb3dd147b55bb75ed1fbd210d7b1f538a8906a454ff44e7ebbd9d96d44"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/ReAnime.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "ReAnime",
+        "internalName": "ReAnime",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Re:ANIME - Anime with Sub & Dub",
+        "fileSize": 61466,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://reanime.wtf/logo-480.webp",
+        "apiVersion": 1,
+        "fileHash": "sha256-ec072c5b9cae8c04cc58b429074b4b55f7a51c5440fcf36f41f19b5897d228a1"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/TheMoviesFlix.cs3",
+        "status": 1,
+        "version": 28,
+        "name": "TheMoviesFlix",
+        "internalName": "TheMoviesFlix",
+        "authors": [
+            "raghav"
+        ],
+        "description": "stream movies & TV series HINDI,ENGLISH - TheMoviesFlix Provider",
+        "fileSize": 83418,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj_C9WX4AwepepLyw_cF-EIJeRpqgI4wDiquYSoP9xDFFAKFtTVM-P_zo&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-95501d0fcafbf528d8089decf17d9a1535812998619d84efd067c79dd275cca2"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/TorrentsV1.cs3",
+        "status": 1,
+        "version": 28,
+        "name": "TorrentsV1",
+        "internalName": "TorrentsV1",
+        "authors": [
+            "raghav"
+        ],
+        "description": "Torrent support for Anime, Movies and TV via Torrentio, TorrentsDB, Animetosho and custom Stremio addons",
+        "fileSize": 123363,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA",
+            "Movie",
+            "TvSeries",
+            "Torrent"
+        ],
+        "iconUrl": "https://png.pngtree.com/element_our/png/20181227/movie-icon-which-is-designed-for-all-application-purpose-new-png_287896.jpg",
+        "apiVersion": 1,
+        "fileHash": "sha256-3f0340f6fd70539055309099fb7d8ee464f96b75dca6c66bf1696e3f6fdc83f8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/TwoDHive.cs3",
+        "status": 1,
+        "version": 22,
+        "name": "TwoDHive",
+        "internalName": "TwoDHive",
+        "authors": [
+            "raghav"
+        ],
+        "description": "Anime and movies from 2Dhive with Sub and Dub support",
+        "fileSize": 60769,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://wallpapers.com/images/hd/anime-symbols-full-metal-alchemist-homunculi-black-and-red-59twpz44gslsiv1o.jpg",
+        "apiVersion": 1,
+        "fileHash": "sha256-13f9636077114d0c42a5d0b78272393f82456c76e89e107328f46af1b5c6ce09"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Xanime.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "Xanime",
+        "internalName": "Xanime",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "anime with sub and dub",
+        "fileSize": 57660,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=xanime.me&sz=%size%",
+        "apiVersion": 1,
+        "fileHash": "sha256-48facdbf628acb6832dbdb43ba93490cfcb0b742d870f462d81ae499b1680a3e"
     }
 ]
