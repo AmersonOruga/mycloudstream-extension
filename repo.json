@@ -3,6 +3,6 @@
   "description": "Personal English-only Movies/TV and English-dub-only Anime providers",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/YOUR_USERNAME/cloudstream-extension/builds/plugins.json"
+    "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/plugins.json"
   ]
 }
