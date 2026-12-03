@@ -18,8 +18,8 @@ class WCOStreamProvider : MainAPI() {
 
     override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
         val doc = app.get(request.data).document
-        val items = doc.select("div.ddmcc ul li a, div.recent-release ul li a")
-            .take(40)
+        val items = doc.select("a[href^=/anime/]")
+            .take(60)
             .mapNotNull { it.toSearchResult() }
         return newHomePageResponse(request.name, items, hasNext = false)
     }
@@ -54,17 +54,19 @@ class WCOStreamProvider : MainAPI() {
         val title = doc.selectFirst("h1, div.video-title a")?.text()?.trim() ?: "Anime"
         val poster = fixUrlNull(doc.selectFirst("div#sidebar_cat img, img.img5")?.attr("src"))
         val plot = doc.selectFirst("div#sidebar_cat p")?.text()?.trim()
-        val episodes = doc.select("div#sidebar_right3 div.cat-eps a")
+        val episodes = doc.select("div#sidebar_right3 div.cat-eps a, div.cat-eps a")
             .mapNotNull { ep ->
                 val epName = ep.text().trim()
                 val epUrl = fixUrlNull(ep.attr("href")) ?: return@mapNotNull null
-                if (epName.contains("Sub", ignoreCase = true) && !FilterUtils.isEnglishDub(epName)) {
+                if (epUrl.contains("english-subbed", ignoreCase = true) ||
+                    (epName.contains("Subbed", ignoreCase = true) && !FilterUtils.isEnglishDub(epName))
+                ) {
                     return@mapNotNull null
                 }
                 newEpisode(epUrl) {
                     this.name = epName
                 }
-            }.reversed()
+            }.distinctBy { it.data }.reversed()
 
         return newAnimeLoadResponse(title, url, TvType.Anime) {
             this.posterUrl = poster
