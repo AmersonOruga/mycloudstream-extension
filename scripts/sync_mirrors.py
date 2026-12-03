@@ -11,7 +11,7 @@ REPOS = [
     "https://raw.githubusercontent.com/KSHITIJ8473/raghav/refs/heads/builds/plugins.json",
 ]
 WANTED_TYPES = {"Movie", "TvSeries", "Anime", "AnimeMovie", "OVA"}
-EXCLUDE_NAMES = {"GoldenAudiobooks", "Comix", "Jellyfin", "PublicSportsIPTV", "QuickIPTV", "OneTouchTV"}
+EXCLUDE_NAMES = {"GoldenAudiobooks", "Comix", "Jellyfin", "PublicSportsIPTV", "QuickIPTV", "OneTouchTV", "YTS", "TorraStream", "TorrentsV1"}
 OWN_PLUGINS = {"AnimeGGProvider"}
 
 
