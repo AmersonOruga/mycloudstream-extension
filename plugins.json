@@ -546,30 +546,6 @@
         "fileHash": "sha256-132b9d46a711a37e458f4f2684e683c2fda8a368034ae3e9854fb63f42346e55"
     },
     {
-        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/TorraStream.cs3",
-        "status": 1,
-        "version": 101,
-        "name": "TorraStream",
-        "internalName": "TorraStream",
-        "authors": [
-            "Phisher98"
-        ],
-        "description": "#1 Best Extension \u2013 MultiAPI-Based with 4K Torrent Support (Debian) Use Extension Settings",
-        "fileSize": 335067,
-        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "language": "en",
-        "tvTypes": [
-            "Movie",
-            "Torrent",
-            "AsianDrama",
-            "TvSeries",
-            "Anime"
-        ],
-        "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-73b1b551c4b4d554fa4278fc315a837a7c7e5511a8093739a25fd91b1e64e6f1"
-    },
-    {
         "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/UHDmoviesProvider.cs3",
         "status": 1,
         "version": 47,
@@ -614,27 +590,6 @@
         "iconUrl": "https://huh.xdmovies.wtf/assets/logo1.png",
         "apiVersion": 1,
         "fileHash": "sha256-78317eabb22f5c0ba6c2d49cab53edf8aae9b8a5e08262fa7b34e20136f4d700"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/YTS.cs3",
-        "status": 1,
-        "version": 12,
-        "name": "YTS",
-        "internalName": "YTS",
-        "authors": [
-            "Phisher98"
-        ],
-        "description": "YTS Movies 4K Support (Torrent)",
-        "fileSize": 86090,
-        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "language": "en",
-        "tvTypes": [
-            "Movie",
-            "Torrent"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/yts.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-d26333c742f8ea8ae62919fc085cf0f6be99881c985595d9df507a9eda06ded6"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/4KHDHub.png",
@@ -2085,31 +2040,6 @@
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj_C9WX4AwepepLyw_cF-EIJeRpqgI4wDiquYSoP9xDFFAKFtTVM-P_zo&s=10",
         "apiVersion": 1,
         "fileHash": "sha256-95501d0fcafbf528d8089decf17d9a1535812998619d84efd067c79dd275cca2"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/TorrentsV1.cs3",
-        "status": 1,
-        "version": 28,
-        "name": "TorrentsV1",
-        "internalName": "TorrentsV1",
-        "authors": [
-            "raghav"
-        ],
-        "description": "Torrent support for Anime, Movies and TV via Torrentio, TorrentsDB, Animetosho and custom Stremio addons",
-        "fileSize": 123363,
-        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "language": "en",
-        "tvTypes": [
-            "Anime",
-            "AnimeMovie",
-            "OVA",
-            "Movie",
-            "TvSeries",
-            "Torrent"
-        ],
-        "iconUrl": "https://png.pngtree.com/element_our/png/20181227/movie-icon-which-is-designed-for-all-application-purpose-new-png_287896.jpg",
-        "apiVersion": 1,
-        "fileHash": "sha256-3f0340f6fd70539055309099fb7d8ee464f96b75dca6c66bf1696e3f6fdc83f8"
     },
     {
         "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/TwoDHive.cs3",
