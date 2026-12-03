@@ -71,9 +71,27 @@ class AnimeGGProvider : MainAPI() {
         callback: (ExtractorLink) -> Unit
     ): Boolean {
         val doc = app.get(data).document
+        val sourceRegex = Regex("""file\s*:\s*["']([^"']*video\.mp4[^"']*)["'][^}]*label\s*:\s*["']([^"']+)["']""")
         doc.select("iframe").forEach { iframe ->
             val src = fixUrlNull(iframe.attr("src")) ?: return@forEach
-            loadExtractor(src, data, subtitleCallback, callback)
+            if (src.contains("/embed/")) {
+                val embedHtml = app.get(src, referer = data).text
+                sourceRegex.findAll(embedHtml).forEach { match ->
+                    val fileUrl = fixUrl(match.groupValues[1])
+                    val label = match.groupValues[2]
+                    callback.invoke(
+                        com.lagradost.cloudstream3.utils.newExtractorLink(
+                            source = name,
+                            name = "$name $label",
+                            url = fileUrl
+                        ) {
+                            this.referer = src
+                        }
+                    )
+                }
+            } else {
+                loadExtractor(src, data, subtitleCallback, callback)
+            }
         }
         return true
     }
