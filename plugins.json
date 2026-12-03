@@ -20,10 +20,10 @@
         "name": "AetherProvider"
     },
     {
-        "fileHash": "sha256-860f8dc330586e5f669541a3382d351ae31d6461dcd9ce79c6e418321ebd932a",
+        "fileHash": "sha256-c1278dceb540f9375f6849e982832d4d0174f31b8b9cafde0f7de5dd5ab45425",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "fileSize": 12641,
+        "fileSize": 12646,
         "status": 1,
         "language": "en",
         "authors": [
