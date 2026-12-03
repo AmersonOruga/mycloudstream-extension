@@ -1,3 +1,3 @@
 rootProject.name = "CloudstreamPlugins"
 
-include(":PersonalAnimeDub")
+include(":PersonalAnimeDub", ":PersonalMoviesTv")
