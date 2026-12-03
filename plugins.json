@@ -728,10 +728,10 @@
         "name": "ShuttletvProvider"
     },
     {
-        "fileHash": "sha256-9fdce6503e4e572582df6e0be8233be76fc1e8e06cbd1e4fa994f7fcae8f61f9",
+        "fileHash": "sha256-befa4304862e94fed4b41a453122ad6912d6e2b8321b5e23841136008c8288ca",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "fileSize": 10773,
+        "fileSize": 10811,
         "status": 1,
         "language": "en",
         "authors": [
