@@ -46,7 +46,9 @@ def main() -> None:
                     continue
 
                 existing = current.get(iname)
-                if existing and existing.get("fileHash") == p.get("fileHash") and existing.get("version") == p.get("version"):
+                if not existing:
+                    continue
+                if existing.get("fileHash") == p.get("fileHash") and existing.get("version") == p.get("version"):
                     continue
 
                 filename = p["url"].split("/")[-1]
