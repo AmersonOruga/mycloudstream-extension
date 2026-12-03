@@ -1,9 +1,29 @@
 [
     {
-        "fileHash": "sha256-161d2014d4f85816e975c0952d94c343e66c0de4b6aa0e190f7efa6f040329c7",
+        "fileHash": "sha256-1b228d3efeecc4fba765d27e095e6424f6e869151808860a880ef0815405b148",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "fileSize": 25895,
+        "fileSize": 9559,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "AetherProvider",
+        "description": "aether.ist (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AetherProvider.cs3",
+        "name": "AetherProvider"
+    },
+    {
+        "fileHash": "sha256-860f8dc330586e5f669541a3382d351ae31d6461dcd9ce79c6e418321ebd932a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 12641,
         "status": 1,
         "language": "en",
         "authors": [
@@ -15,16 +35,100 @@
             "OVA"
         ],
         "version": 1,
-        "internalName": "PersonalAnimeDub",
-        "description": "Personal English-Dub-Only Anime Providers",
-        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/PersonalAnimeDub.cs3",
-        "name": "PersonalAnimeDub"
+        "internalName": "AnimeGGProvider",
+        "description": "animegg.org (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AnimeGGProvider.cs3",
+        "name": "AnimeGGProvider"
     },
     {
-        "fileHash": "sha256-23163cbd98f612c3404d42e9087fdbe2622d0fe91c8341973b215ddcb72af6f3",
+        "fileHash": "sha256-0b13a143f1b10baecb9bc7f16ac2dd2130e01bb7b6678151bb4cc61748fdd20d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "fileSize": 23277,
+        "fileSize": 10769,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "AnimestreamProvider",
+        "description": "animestream.net (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AnimestreamProvider.cs3",
+        "name": "AnimestreamProvider"
+    },
+    {
+        "fileHash": "sha256-87bb98348a96c08e9e03668500dcf091f90a0554eba9f433913009a76632b1a9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10744,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "AnimexProvider",
+        "description": "animex.one (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AnimexProvider.cs3",
+        "name": "AnimexProvider"
+    },
+    {
+        "fileHash": "sha256-2c7f5293f0208d5a5d584a2550334e36acccdd8edb34cb99c02937b313e3d8e1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10743,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "AnisugeProvider",
+        "description": "anisuge.tv (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AnisugeProvider.cs3",
+        "name": "AnisugeProvider"
+    },
+    {
+        "fileHash": "sha256-c5896576131091a81c291beec66bfa8cc09bd522d58cf28c3460b0a837297a3a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10748,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "AnitakuProvider",
+        "description": "anitaku.io (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/AnitakuProvider.cs3",
+        "name": "AnitakuProvider"
+    },
+    {
+        "fileHash": "sha256-9e5246b77c1bc2673bd873e94d85224473cffa4ac7425207a3c74b77b7bb4756",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9573,
         "status": 1,
         "language": "en",
         "authors": [
@@ -35,9 +139,794 @@
             "TvSeries"
         ],
         "version": 1,
-        "internalName": "PersonalMoviesTv",
-        "description": "Personal English-Only Movies & TV Providers",
-        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/PersonalMoviesTv.cs3",
-        "name": "PersonalMoviesTv"
+        "internalName": "CinebytvProvider",
+        "description": "cinebytv.com (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/CinebytvProvider.cs3",
+        "name": "CinebytvProvider"
+    },
+    {
+        "fileHash": "sha256-82b4681deb0cf284eeb8686ef64499497757e7ce38266fc9525d7f1c09f1c112",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9547,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "CnoProvider",
+        "description": "cno.to (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/CnoProvider.cs3",
+        "name": "CnoProvider"
+    },
+    {
+        "fileHash": "sha256-e09dac88c129330f4fe3dcbc8c870b3a78a2cb3fe84011c9b9debc3164c024e5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9569,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "DacifyProvider",
+        "description": "dacify.net (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/DacifyProvider.cs3",
+        "name": "DacifyProvider"
+    },
+    {
+        "fileHash": "sha256-1ac2615b448c37209a9ad20afcf61bdfa33847ccea1778fd28e63758b57d7587",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9566,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "DorabyProvider",
+        "description": "doraby.com (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/DorabyProvider.cs3",
+        "name": "DorabyProvider"
+    },
+    {
+        "fileHash": "sha256-bb655f6a198d241dcfd8fd96878455dec9b1319214a4dda8e8d32b6e349d94f8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9551,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "DuloProvider",
+        "description": "dulo.mov (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/DuloProvider.cs3",
+        "name": "DuloProvider"
+    },
+    {
+        "fileHash": "sha256-28e0e615ebb58d0c4892eb35d904f721dcdbcc8259caad8d467a92101ea60783",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9590,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "FlickerMiniProvider",
+        "description": "flicker-mini.pages.dev (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/FlickerMiniProvider.cs3",
+        "name": "FlickerMiniProvider"
+    },
+    {
+        "fileHash": "sha256-57d51ff26b754b75a1fdec5d773000eb2285942f4c11f1512e4ac0b51d0dc2c2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9572,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "FlixerProvider",
+        "description": "flixer.gd (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/FlixerProvider.cs3",
+        "name": "FlixerProvider"
+    },
+    {
+        "fileHash": "sha256-5b5dd58ffcbc015d7c5e577da4f5505304fdd4ede83d0b90f1921807dfd3f302",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9579,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "FmoviessProvider",
+        "description": "fmoviess.org (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/FmoviessProvider.cs3",
+        "name": "FmoviessProvider"
+    },
+    {
+        "fileHash": "sha256-ec8e82998998cc7471f49418bc80555480199874b5c1354948515f50ba036ab6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9580,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "GoojaraProvider",
+        "description": "goojara.to (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/GoojaraProvider.cs3",
+        "name": "GoojaraProvider"
+    },
+    {
+        "fileHash": "sha256-5a95d7680723c5c1883eb5bf20974198b2ac7ed826af8b9c8da6f62f5a6894dc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9572,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Hdtoday24Provider",
+        "description": "hdtoday24.at (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Hdtoday24Provider.cs3",
+        "name": "Hdtoday24Provider"
+    },
+    {
+        "fileHash": "sha256-411940ccf77e902484b7199fb90a204f44c49ce0edfb53aced09b340c0229975",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9580,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "HydrahdProvider",
+        "description": "hydrahd.gd (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/HydrahdProvider.cs3",
+        "name": "HydrahdProvider"
+    },
+    {
+        "fileHash": "sha256-250da6300be1b121d71af2530a1a5f42812796c5657895635ad87ba6fc84e001",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10765,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "JustanimeProvider",
+        "description": "justanime.to (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/JustanimeProvider.cs3",
+        "name": "JustanimeProvider"
+    },
+    {
+        "fileHash": "sha256-421a1f9f7811b93877c31935c966eb60d965a19e66689aeaa2dbd5618c93792a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10748,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "KaaProvider",
+        "description": "kaa.lt (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/KaaProvider.cs3",
+        "name": "KaaProvider"
+    },
+    {
+        "fileHash": "sha256-291c60897e407ac8b8223245ae453f05b330feef9bd2723a971faada942181ee",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9585,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "LatestmoviesProvider",
+        "description": "latestmovies.net (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/LatestmoviesProvider.cs3",
+        "name": "LatestmoviesProvider"
+    },
+    {
+        "fileHash": "sha256-b195582f54c37d6380c842a503795f4b104867490dad320b3b0c0242a3d9cb95",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9573,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "LemovieProvider",
+        "description": "lemovie.site (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/LemovieProvider.cs3",
+        "name": "LemovieProvider"
+    },
+    {
+        "fileHash": "sha256-e72a2395b0c9a07f5144163a54271f31123baf007caa76fd3c680722cfa6144a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9582,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Lookmovie2Provider",
+        "description": "lookmovie2.to (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Lookmovie2Provider.cs3",
+        "name": "Lookmovie2Provider"
+    },
+    {
+        "fileHash": "sha256-7300208ffd6a80135ebfe7fcab394ff12500f43c94916c1c0099dc9ccce5372f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9569,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "M4uhdProvider",
+        "description": "m4uhd.page (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/M4uhdProvider.cs3",
+        "name": "M4uhdProvider"
+    },
+    {
+        "fileHash": "sha256-de5ca3f947aedc5f5715bd335b6fb500a265f9457b60dd123f93779e76e86538",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9553,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MappleProvider",
+        "description": "mapple.fun (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MappleProvider.cs3",
+        "name": "MappleProvider"
+    },
+    {
+        "fileHash": "sha256-a934d05b14063c1e6505b5760e6fbb52a2e60604b78d8caa41adae0e4fb87ebd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10746,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "MiruroProvider",
+        "description": "miruro.to (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MiruroProvider.cs3",
+        "name": "MiruroProvider"
+    },
+    {
+        "fileHash": "sha256-f49944ffa9ec35435aa93c5e4d29934ef55ca2a5ffd633e77f2059cd83cd9f99",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9565,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MoviepireProvider",
+        "description": "moviepire.ru (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MoviepireProvider.cs3",
+        "name": "MoviepireProvider"
+    },
+    {
+        "fileHash": "sha256-2961b3147ee3db4052e536d4fe90857674c0c56cff130342a876b4668831f35b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9551,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "MovyProvider",
+        "description": "movy.sx (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/MovyProvider.cs3",
+        "name": "MovyProvider"
+    },
+    {
+        "fileHash": "sha256-9d9955d468ff6ee60c51df495445ae12b67209fc6af14b6dd9e0bd28dcf984b5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9591,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "OfficialmovieboxProvider",
+        "description": "officialmoviebox.com (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/OfficialmovieboxProvider.cs3",
+        "name": "OfficialmovieboxProvider"
+    },
+    {
+        "fileHash": "sha256-5f74737874dda53f70e90e1866c32a13ba25d9343ff660abc798ef38a2062749",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9573,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "OnionplayProvider",
+        "description": "onionplay.ae (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/OnionplayProvider.cs3",
+        "name": "OnionplayProvider"
+    },
+    {
+        "fileHash": "sha256-18c26d3634d52d8286741ad8f8454c5d5253e73a25caf61b6381eb12927454bd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9583,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "PressplayzProvider",
+        "description": "pressplayz.top (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/PressplayzProvider.cs3",
+        "name": "PressplayzProvider"
+    },
+    {
+        "fileHash": "sha256-0428229c80c8f38e16aa5283233fba97440930d88b518cda79aa305d10364057",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9581,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "PrimeshowsProvider",
+        "description": "primeshows.org (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/PrimeshowsProvider.cs3",
+        "name": "PrimeshowsProvider"
+    },
+    {
+        "fileHash": "sha256-501f336b9ea41ca8b412de1d79e5ec3aef41f1ee3c7b204bf6f4ceed5a679f26",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9574,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "PrimewireProvider",
+        "description": "primewire.mov (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/PrimewireProvider.cs3",
+        "name": "PrimewireProvider"
+    },
+    {
+        "fileHash": "sha256-fff0e4a6224febda1e735e2f12c6f3b907e137ef7721975e11728843e59201ad",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9585,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "RamoflixProvider",
+        "description": "ramoflix.org (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/RamoflixProvider.cs3",
+        "name": "RamoflixProvider"
+    },
+    {
+        "fileHash": "sha256-6f0bc8ccac3bee672faf7a09e6442a410ef1ec464ec3b57d0d723cc9dea5932e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9568,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "ReelixProvider",
+        "description": "reelix.ac (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/ReelixProvider.cs3",
+        "name": "ReelixProvider"
+    },
+    {
+        "fileHash": "sha256-83f4459e6552a7cd8ac998df67da2b85885b6f87e3242b5199ad4270f31fcd54",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9576,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "RivestreamProvider",
+        "description": "rivestream.app (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/RivestreamProvider.cs3",
+        "name": "RivestreamProvider"
+    },
+    {
+        "fileHash": "sha256-7a1c8a76f80610ac9eb733d779025b68c801966b7ba34513ad91b4803533c843",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9573,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "ShuttletvProvider",
+        "description": "shuttletv.pk (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/ShuttletvProvider.cs3",
+        "name": "ShuttletvProvider"
+    },
+    {
+        "fileHash": "sha256-9fdce6503e4e572582df6e0be8233be76fc1e8e06cbd1e4fa994f7fcae8f61f9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10773,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "Site123animehubProvider",
+        "description": "123animehub.cc (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Site123animehubProvider.cs3",
+        "name": "Site123animehubProvider"
+    },
+    {
+        "fileHash": "sha256-fafcaa4b3164b065585ffbbc46a1c9c2a46062930c49d7dc7ba14609f0ebe064",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9598,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Site123moviesfreeProvider",
+        "description": "123moviesfree.net (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Site123moviesfreeProvider.cs3",
+        "name": "Site123moviesfreeProvider"
+    },
+    {
+        "fileHash": "sha256-e0a3d16190d9047defe76265b650992384a8e34513a8f9857a1f2864c2b7fd60",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9567,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Site7moviesProvider",
+        "description": "7movies.ws (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Site7moviesProvider.cs3",
+        "name": "Site7moviesProvider"
+    },
+    {
+        "fileHash": "sha256-1a1d09f3f8541f9187be93b543e2328b1e9cdcc29328aa9eba0c001c59a3814d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9584,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "Soap2dayhdProvider",
+        "description": "soap2dayhd.net (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Soap2dayhdProvider.cs3",
+        "name": "Soap2dayhdProvider"
+    },
+    {
+        "fileHash": "sha256-6312d7bf6aec9ab1fa53977b735ccd659a067b351e09ac4501322b3d71c3b84e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9574,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "StellarProvider",
+        "description": "stellar.rip (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/StellarProvider.cs3",
+        "name": "StellarProvider"
+    },
+    {
+        "fileHash": "sha256-54e4d28bac0273021f02b399d5db015f460bb6a9556cd5effb5ee756adaf47a6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9591,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "VidplayProvider",
+        "description": "vidplay.top (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VidplayProvider.cs3",
+        "name": "VidplayProvider"
+    },
+    {
+        "fileHash": "sha256-0c8a2067084d23d9b655716f37d1061c0791babbb4928ecdd8a98193ca3576ee",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 10780,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "WCOStreamProvider",
+        "description": "wcostream.tv (English Dub Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/WCOStreamProvider.cs3",
+        "name": "WCOStreamProvider"
+    },
+    {
+        "fileHash": "sha256-0686f8e9fd3d1b4cd74dadbeb72c4bd9660d4d1f6b4829a5be211f2bfa5b7d47",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9587,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "WillowmoviesProvider",
+        "description": "willowmovies.com (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/WillowmoviesProvider.cs3",
+        "name": "WillowmoviesProvider"
+    },
+    {
+        "fileHash": "sha256-f73435bf24fe9207859ac9a650ab91fbad513acdce41751435d63d60b630ea60",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9575,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "WmoviesProvider",
+        "description": "wmovies.nl (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/WmoviesProvider.cs3",
+        "name": "WmoviesProvider"
+    },
+    {
+        "fileHash": "sha256-4f5f3e650b60895939aa29eebbb828d9ae9767ed9c1434e1b58be7a65eb60e96",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "fileSize": 9583,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Personal"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "YesmoviesProvider",
+        "description": "yesmovies.ag (English Only)",
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/YesmoviesProvider.cs3",
+        "name": "YesmoviesProvider"
     }
 ]
