@@ -56,3 +56,9 @@ Everything in this repo is released into the public domain. You may use it howev
 
 This template as well as the gradle plugin and the whole plugin system is **heavily** based on [Aliucord](https://github.com/Aliucord).
 *Go use it, it's a great mobile discord client mod!*
+
+## Mirrored Sources
+Some `.cs3` plugins on the `builds` branch are mirrored and filtered (English-only Movies/TV and Anime, excluding IPTV, audiobooks, and torrent-only plugins) from:
+- https://github.com/phisher98/cloudstream-extensions-phisher
+- https://github.com/kotlinsyd/plaviohd
+- https://github.com/KSHITIJ8473/raghav
