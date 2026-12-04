@@ -1138,25 +1138,27 @@
         "name": "MoviesMod"
     },
     {
-        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/Movy.png",
-        "fileHash": "sha256-d904e2f6f7503fb1a7d215ce23ba80cc4502307ad560993e3ee82f8ac6922509",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "fileSize": 50096,
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Movy.cs3",
         "status": 1,
-        "language": "en",
+        "version": 7,
+        "name": "Movy",
+        "internalName": "Movy",
         "authors": [
-            "Kotlinsyd"
+            "KSHITIJ8473"
         ],
+        "description": "Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)",
+        "fileSize": 76635,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "Anime",
+            "AnimeMovie"
         ],
-        "version": 2,
-        "internalName": "Movy",
-        "description": "The Movy source only, powered by the PlavioHD addon.",
-        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/Movy.cs3",
-        "name": "Movy"
+        "iconUrl": "https://www.movy.sx/icon-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-e807cb50d1f139503d01287fda213cba9de03abb6e7e48b5074c083bbd6db387"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icon.png",
@@ -1411,25 +1413,25 @@
         "name": "VAplayer"
     },
     {
-        "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/VegaMovies.png",
-        "fileHash": "sha256-49f9420aec5a26d5b964ac58c2dbdf67a68bb2f3e3e3b20b8957cb5f3d1d8184",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
-        "fileSize": 50128,
+        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VegaMovies.cs3",
         "status": 1,
-        "language": "en",
+        "version": 11,
+        "name": "VegaMovies",
+        "internalName": "VegaMovies",
         "authors": [
-            "Kotlinsyd"
+            "KSHITIJ8473"
         ],
+        "description": "Movies and series from Vegamovies and Rogmovies in one place",
+        "fileSize": 93056,
+        "repositoryUrl": "https://github.com/AmersonOruga/mycloudstream-extension",
+        "language": "en",
         "tvTypes": [
             "Movie",
             "TvSeries"
         ],
-        "version": 2,
-        "internalName": "VegaMovies",
-        "description": "The VegaMovies source only, powered by the PlavioHD addon.",
-        "url": "https://raw.githubusercontent.com/AmersonOruga/mycloudstream-extension/builds/VegaMovies.cs3",
-        "name": "VegaMovies"
+        "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
+        "apiVersion": 1,
+        "fileHash": "sha256-566daecae653df761a199c36bafd8aeff8327c3d2c2e9632bec658ef03334158"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/kotlinsyd/plaviohd/main/icons/VidBolt.png",
